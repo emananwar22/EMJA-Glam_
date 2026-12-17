@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EMJA Glam - Makeup and Nail Art Studio. Bridal, party, soft glam and natural makeup plus elegant nail art.">
+    <title>EMJA Glam | Makeup and Nail Art Studio</title>
+
+    <!-- Google Fonts (free). If you are offline, the site falls back to Georgia / Arial. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- Our own stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER / NAVIGATION ===================== -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="EMJA Glam home">
+                <span class="logo-script">EMJA</span>
+                <span class="logo-text">Glam</span>
+            </a>
+
+            <!-- Hamburger button (visible on small screens only) -->
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#makeup" class="nav-link">Makeup</a></li>
+                    <li><a href="#nails" class="nav-link">Nail Art</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#suggestions" class="nav-link">Suggestions</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#booking" class="btn btn-small">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===================== HOME / HERO ===================== -->
+        <section id="home" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text reveal">
+                    <p class="eyebrow">Makeup &amp; Nail Art Studio</p>
+                    <h1>Welcome to <span class="script">EMJA Glam</span></h1>
+                    <p class="tagline">Beauty Begins With You</p>
+                    <p class="hero-intro">
+                        From radiant bridal looks to delicate hand-painted nail art, we create
+                        polished, personal beauty that helps you feel confident for every moment.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn">Explore Services</a>
+                        <a href="#booking" class="btn btn-outline">Request a Booking</a>
+                    </div>
+                </div>
+
+                <div class="hero-image reveal">
+                    <!-- Put your hero photo at images/hero.jpg -->
+                    <figure class="img-frame" data-label="Makeup Portrait">
+                        <img src="images/hero.jpg" alt="Model wearing soft glam makeup by EMJA Glam" data-fallback>
+                    </figure>
+                    <div class="hero-badge">
+                        <strong>Makeup</strong>
+                        <span>+</span>
+                        <strong>Nail Art</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== ABOUT ===================== -->
+        <section id="about" class="section section-soft">
+            <div class="container about-grid">
+                <div class="about-image reveal">
+                    <figure class="img-frame" data-label="Our Studio">
+                        <img src="images/about.jpg" alt="EMJA Glam studio makeup and nail station" data-fallback>
+                    </figure>
+                </div>
+
+                <div class="about-text reveal">
+                    <p class="eyebrow">About Us</p>
+                    <h2 class="section-title">Where Makeup Meets Nail Art</h2>
+                    <p>
+                        <strong>EMJA Glam</strong> is a makeup and nail art studio that brings two
+                        beauty services together in one place. Instead of visiting different
+                        artists, you can complete your whole look with us — from flawless skin and
+                        eyes to perfectly matched nails.
+                    </p>
+                    <p>
+                        Every look is planned around you: your occasion, your outfit and your
+                        personal style. We use gentle, quality products and pay attention to every
+                        small detail.
+                    </p>
+                    <ul class="about-points">
+                        <li>Makeup and nail art in one studio</li>
+                        <li>Looks matched to your outfit and occasion</li>
+                        <li>Clean tools and a relaxing experience</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== MAKEUP GALLERY ===================== -->
+        <section id="makeup" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Portfolio</p>
+                    <h2 class="section-title">Makeup Gallery</h2>
+                    <p class="section-sub">A few of the looks we love creating. Click any card to view it larger.</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="gallery-card reveal">
+                        <figure class="img-frame" data-label="Bridal Makeup">
+                            <img src="images/makeup-bridal.jpg" alt="Bridal makeup look" data-fallback>
+                        </figure>
+                        <div class="card-body">
+                            <h3>Bridal Makeup</h3>
+                            <p>Long-lasting, camera-ready glow for your most important day.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reveal">
+                        <figure class="img-frame" data-label="Party Makeup">
+                            <img src="images/makeup-party.jpg" alt="Party makeup look with bold eyes" data-fallback>
+                        </figure>
+                        <div class="card-body">
+                            <h3>Party Makeup</h3>
+                            <p>Defined eyes, shimmer and statement lips for evenings out.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reveal">
+                        <figure class="img-frame" data-label="Soft Glam">
+                            <img src="images/makeup-softglam.jpg" alt="Soft glam makeup look" data-fallback>
+                        </figure>
+                        <div class="card-body">
+                            <h3>Soft Glam</h3>
+                            <p>Warm, blended and polished — elegant without being heavy.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reveal">
+                        <figure class="img-frame" data-label="Natural Makeup">
+                            <img src="images/makeup-natural.jpg" alt="Natural everyday makeup look" data-fallback>
+                        </figure>
+                        <div class="card-body">
+                            <h3>Natural Makeup</h3>
+                            <p>Fresh skin and subtle enhancement for a "your best self" look.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== NAIL ART GALLERY ===================== -->
+        <section id="nails" class="section section-soft">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Portfolio</p>
+                    <h2 class="section-title">Nail Art Gallery</h2>
+                    <p class="section-sub">From timeless and elegant to playful and creative.</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="gallery-card reveal">
+                        <figure class="img-frame" data-label="Elegant Nails">
+                            <img src="images/nail-elegant.jpg" alt="Elegant nude nail design" data-fallback>
+                        </figure>
+                        <div class="card-body">
+                            <h3>Elegant Nails</h3>
+                            <p>Clean nudes, French tips and soft pearl finishes.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reveal">
+                        <figure class="img-frame" data-label="Bridal Nails">
+                            <img src="images/nail-bridal.jpg" alt="Bridal nail art with delicate details" data-fallback>
+                        </figure>
+                        <div class="card-body">
+                            <h3>Bridal Nails</h3>
+                            <p>Delicate details and subtle sparkle to match your bridal look.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reveal">
+                        <figure class="img-frame" data-label="Gel Nails">
+                            <img src="images/nail-gel.jpg" alt="Glossy gel nails" data-fallback>
+                        </figure>
+                        <div class="card-body">
+                            <h3>Gel Nails</h3>
+                            <p>Glossy, chip-resistant colour that lasts for weeks.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card reveal">
+                        <figure class="img-frame" data-label="Creative Nails">
+                            <img src="images/nail-creative.jpg" alt="Creative hand-painted nail art" data-fallback>
+                        </figure>
+                        <div class="card-body">
+                            <h3>Creative Nail Art</h3>
+                            <p>Hand-painted designs, charms and custom patterns.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== SERVICES & PACKAGES ===================== -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">What We Offer</p>
+                    <h2 class="section-title">Services &amp; Packages</h2>
+                    <p class="section-sub">Estimated prices — the final price depends on your chosen design and requirements.</p>
+                </div>
+
+                <h3 class="group-title">Makeup Services</h3>
+                <div class="service-grid">
+                    <article class="service-card reveal">
+                        <h4>Bridal Makeup</h4>
+                        <p class="price">from $150</p>
+                        <p>Full bridal look with skin prep, lashes and a touch-up kit.</p>
+                        <button class="btn btn-outline btn-small book-btn" data-service="Bridal Makeup">Book This</button>
+                    </article>
+                    <article class="service-card reveal">
+                        <h4>Party Makeup</h4>
+                        <p class="price">from $60</p>
+                        <p>Glamorous look for parties, dinners and events.</p>
+                        <button class="btn btn-outline btn-small book-btn" data-service="Party Makeup">Book This</button>
+                    </article>
+                    <article class="service-card reveal">
+                        <h4>Soft Glam</h4>
+                        <p class="price">from $55</p>
+                        <p>Blended, warm and flattering for any special day.</p>
+                        <button class="btn btn-outline btn-small book-btn" data-service="Soft Glam Makeup">Book This</button>
+                    </article>
+                    <article class="service-card reveal">
+                        <h4>Natural Makeup</h4>
+                        <p class="price">from $40</p>
+                        <p>Light, fresh finish for work, photos or everyday.</p>
+                        <button class="btn btn-outline btn-small book-btn" data-service="Natural Makeup">Book This</button>
+                    </article>
+                </div>
+
+                <h3 class="group-title">Nail Art Services</h3>
+                <div class="service-grid">
+                    <article class="service-card reveal">
+                        <h4>Classic Manicure</h4>
+                        <p class="price">from $20</p>
+                        <p>Shaping, cuticle care and polish in your favourite shade.</p>
+                        <button class="btn btn-outline btn-small book-btn" data-service="Classic Manicure">Book This</button>
+                    </article>
+                    <article class="service-card reveal">
+                        <h4>Gel Nails</h4>
+                        <p class="price">from $35</p>
+                        <p>Long-lasting glossy gel colour with a flawless finish.</p>
+                        <button class="btn btn-outline btn-small book-btn" data-service="Gel Nails">Book This</button>
+                    </article>
+                    <article class="service-card reveal">
+                        <h4>Bridal Nail Art</h4>
+                        <p class="price">from $50</p>
+                        <p>Elegant detailing designed to match your bridal outfit.</p>
+                        <button class="btn btn-outline btn-small book-btn" data-service="Bridal Nail Art">Book This</button>
+                    </article>
+                    <article class="service-card reveal">
+                        <h4>Creative Nail Art</h4>
+                        <p class="price">from $45</p>
+                        <p>Custom hand-painted designs, charms and accents.</p>
+                        <button class="btn btn-outline btn-small book-btn" data-service="Creative Nail Art">Book This</button>
+                    </article>
+                </div>
+
+                <h3 class="group-title">Glam Packages</h3>
+                <div class="service-grid package-grid">
+                    <article class="service-card package reveal">
+                        <h4>Bridal Glam Package</h4>
+                        <p class="price">from $190</p>
+                        <p>Bridal makeup + bridal nail art, perfectly coordinated.</p>
+                        <button class="btn btn-small book-btn" data-service="Bridal Glam Package">Book This</button>
+                    </article>
+                    <article class="service-card package featured reveal">
+                        <span class="ribbon">Most Popular</span>
+                        <h4>Party Glam Package</h4>
+                        <p class="price">from $90</p>
+                        <p>Party makeup + gel nails for a complete evening look.</p>
+                        <button class="btn btn-small book-btn" data-service="Party Glam Package">Book This</button>
+                    </article>
+                    <article class="service-card package reveal">
+                        <h4>Everyday Fresh Package</h4>
+                        <p class="price">from $65</p>
+                        <p>Natural makeup + classic manicure for an effortless finish.</p>
+                        <button class="btn btn-small book-btn" data-service="Everyday Fresh Package">Book This</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== PERSONALIZED SUGGESTIONS ===================== -->
+        <section id="suggestions" class="section section-soft">
+            <div class="container narrow">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Just For You</p>
+                    <h2 class="section-title">Personalized Suggestions</h2>
+                    <p class="section-sub">Tell us about your occasion and taste, and we'll suggest a look.</p>
+                </div>
+
+                <form id="suggestionForm" class="form-card reveal" novalidate>
+                    <div class="form-row">
+                        <label for="occasion">Occasion</label>
+                        <select id="occasion" name="occasion" required>
+                            <option value="">Select an occasion</option>
+                            <option value="wedding">Wedding / Bridal</option>
+                            <option value="party">Party / Night Out</option>
+                            <option value="engagement">Engagement / Henna</option>
+                            <option value="photoshoot">Photoshoot</option>
+                            <option value="daily">Everyday / Office</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="style">Preferred Makeup Style</label>
+                        <select id="style" name="style" required>
+                            <option value="">Select a style</option>
+                            <option value="natural">Natural</option>
+                            <option value="softglam">Soft Glam</option>
+                            <option value="glam">Full Glam</option>
+                            <option value="bold">Bold &amp; Dramatic</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="form-row">
+                        <legend>Favourite Colours <small>(choose one or more)</small></legend>
+                        <div class="chips">
+                            <label class="chip"><input type="checkbox" name="colors" value="pink"><span>Pink</span></label>
+                            <label class="chip"><input type="checkbox" name="colors" value="nude"><span>Nude</span></label>
+                            <label class="chip"><input type="checkbox" name="colors" value="red"><span>Red</span></label>
+                            <label class="chip"><input type="checkbox" name="colors" value="gold"><span>Gold</span></label>
+                            <label class="chip"><input type="checkbox" name="colors" value="purple"><span>Purple</span></label>
+                            <label class="chip"><input type="checkbox" name="colors" value="blue"><span>Blue</span></label>
+                            <label class="chip"><input type="checkbox" name="colors" value="green"><span>Green</span></label>
+                        </div>
+                    </fieldset>
+
+                    <p class="form-error" id="suggestionError" role="alert"></p>
+                    <button type="submit" class="btn">Get My Suggestions</button>
+                </form>
+
+                <!-- Suggestions are written into this box by script.js -->
+                <div id="suggestionResult" class="result-card" aria-live="polite" hidden></div>
+            </div>
+        </section>
+
+        <!-- ===================== BOOKING REQUEST ===================== -->
+        <section id="booking" class="section">
+            <div class="container narrow">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Reserve Your Glam</p>
+                    <h2 class="section-title">Booking Request</h2>
+                    <p class="section-sub">Send us a request and we'll contact you to confirm the time. No payment is needed online.</p>
+                </div>
+
+                <form id="bookingForm" class="form-card reveal" novalidate>
+                    <div class="form-row">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="phone">Contact Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="e.g. +00 000 0000000" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="service">Preferred Service</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <optgroup label="Makeup">
+                                <option>Bridal Makeup</option>
+                                <option>Party Makeup</option>
+                                <option>Soft Glam Makeup</option>
+                                <option>Natural Makeup</option>
+                            </optgroup>
+                            <optgroup label="Nail Art">
+                                <option>Classic Manicure</option>
+                                <option>Gel Nails</option>
+                                <option>Bridal Nail Art</option>
+                                <option>Creative Nail Art</option>
+                            </optgroup>
+                            <optgroup label="Packages">
+                                <option>Bridal Glam Package</option>
+                                <option>Party Glam Package</option>
+                                <option>Everyday Fresh Package</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+
+                    <p class="form-error" id="bookingError" role="alert"></p>
+                    <button type="submit" class="btn">Send Booking Request</button>
+                </form>
+
+                <!-- Confirmation message shown after a successful submit -->
+                <div id="bookingConfirm" class="result-card success" aria-live="polite" hidden></div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section id="contact" class="section section-soft">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Get In Touch</p>
+                    <h2 class="section-title">Contact Us</h2>
+                    <p class="section-sub">We'd love to hear from you. Edit these sample details with your real information.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card reveal">
+                        <div class="contact-icon" aria-hidden="true">&#9990;</div>
+                        <h4>Phone</h4>
+                        <p>+00 000 0000000</p>
+                    </div>
+                    <div class="contact-card reveal">
+                        <div class="contact-icon" aria-hidden="true">&#9993;</div>
+                        <h4>Email</h4>
+                        <p>hello@emjaglam.com</p>
+                    </div>
+                    <div class="contact-card reveal">
+                        <div class="contact-icon" aria-hidden="true">&#9734;</div>
+                        <h4>Studio Hours</h4>
+                        <p>Mon – Sat: 10:00 am – 7:00 pm<br>Sunday: By appointment</p>
+                    </div>
+                </div>
+
+                <!-- Replace the "#" links with your real social media pages -->
+                <div class="social-links reveal">
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="Facebook">Facebook</a>
+                    <a href="#" aria-label="TikTok">TikTok</a>
+                    <a href="#" aria-label="WhatsApp">WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="#home" class="logo logo-light">
+                <span class="logo-script">EMJA</span>
+                <span class="logo-text">Glam</span>
+            </a>
+            <p>Makeup and Nail Art Studio &mdash; Beauty Begins With You</p>
+            <p class="copyright">&copy; <span id="year">2026</span> EMJA Glam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Image viewer (opens when a gallery image is clicked) -->
+    <div class="lightbox" id="lightbox" hidden>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button>
+        <figure>
+            <img src="" alt="" id="lightboxImg">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+    </div>
+
+    <!-- Back to top button -->
+    <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+    <!-- Our own JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
